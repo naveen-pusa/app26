@@ -1,9 +1,10 @@
-import Button from 'react-bootstrap/Button';
-import Card from 'react-bootstrap/Card';
+import React from 'react'
+import { Button, Card } from 'react-bootstrap'
 
-function Cards() {
+const Box = () => {
   return (
-    <div className='d-flex justify-content-evenly container mt-5'>
+    <div>
+      <div className='d-flex justify-content-evenly container mt-5'>
         <Card style={{ width: '18rem' }}>
       {/* <Card.Img variant="top" src="holder.js/100px180" /> */}
       <Card.Body>
@@ -52,8 +53,10 @@ function Cards() {
       </Card.Body>
     </Card>
 
+
     </div>
-  );
+    </div>
+  )
 }
 
-export default Cards;
+export default Box
