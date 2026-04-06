@@ -7,6 +7,7 @@ import BCarousel from './components/carousel/BCarousel.jsx'
 import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
 import '../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'
 import Parent from './components/Parent.jsx'
+import VirtualDom from './components/VirtualDom.jsx'
 
 const App = () => {
   return (
@@ -16,6 +17,7 @@ const App = () => {
       <Box/>
       <Footer/>
       <Parent/>
+      <VirtualDom/>
     </div>
   )
 }
