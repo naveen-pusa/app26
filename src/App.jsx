@@ -11,15 +11,14 @@ import VirtualDom from './components/VirtualDom.jsx'
 
 const App = () => {
   return (
-    <div>
+  <div>
       <Header/>
       <BCarousel/>
       <Box/>
-      <Footer/>
       <Parent/>
+      <Footer/>
       <VirtualDom/>
-    </div>
+  </div>
   )
 }
-
 export default App
