@@ -7,6 +7,7 @@ import BCarousel from '../carousel/BCarousel';
 function Header() {
   return (
     <>
+    <h1>Header</h1>
       <div className='bg-primary p-3 d-flex justify-content-evenly'>
         <Nav
           activeKey="/home"
