@@ -112,3 +112,22 @@ code {
 .carousel-inner{
   height: 500px;
 }
+.continer img{
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+.continer{
+  border: 2px solid black;
+  width: 250px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.cards{
+  display: flex;
+  gap: 30px;
+  justify-content: space-evenly;
+}
