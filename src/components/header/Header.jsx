@@ -14,7 +14,7 @@ function Header() {
     {name:"Footer",path:"/footer"}
   ]
 
-  return (
+  return (    
     <>
      <nav class="navbar navbar-expand-lg navbar-light bg-light">
   <div class="container-fluid">
@@ -26,7 +26,7 @@ function Header() {
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         {naviagtion.map(item =>(
         <Link className='nav-link' to={item.path}>
-            {item.name}
+               {item.name}
         </Link>
       ))}
       </ul>
