@@ -11,7 +11,8 @@ function Header() {
     {name:"Home", path:"/"},
     {name:"Products",path:"/products"},
     {name:"Cards", path:"/cards"},
-    {name:"Footer",path:"/footer"}
+    {name:"Footer",path:"/footer"},
+    {name:'UserList', path:"/userList"}
   ]
 
   return (    
